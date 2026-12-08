@@ -1,0 +1,20 @@
+{
+  "name": "molmo_utils",
+  "package": "molmo-utils",
+  "version": "1.0.0",
+  "title": "مكتبة molmo_utils للغة APL",
+  "description": "مكتبة molmo_utils للغة APL. كلمات عربية للغة APL تلف حزمة molmo_utils.",
+  "entry": "molmo_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "molmo-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "molmo_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-molmo_utils"
+}
